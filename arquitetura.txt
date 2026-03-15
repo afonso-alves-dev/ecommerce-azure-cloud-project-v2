@@ -1,0 +1,23 @@
+Cloud E-commerce Architecture (Improved)
+
+User
+ ↓
+Frontend (React / Web App)
+ ↓
+API Gateway
+ ↓
+Backend API (Flask App Service)
+ ↓
+Azure SQL Database
+
+Storage:
+Azure Blob Storage (images)
+
+Monitoring:
+Azure Monitor + Application Insights
+
+Security:
+Azure AD + JWT
+
+Scaling:
+Azure App Service Auto Scaling
